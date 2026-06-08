@@ -1,0 +1,16 @@
+{
+    "name": "happyhorse",
+    "version": "1.0.0",
+    "description": "Video generation API client",
+    "main": "cli.js",
+    "bin": {
+        "happyhorse": "./cli.js"
+    },
+    "scripts": {
+        "start": "node cli.js",
+        "help": "node cli.js --help"
+    },
+    "keywords": ["video", "generation", "api"],
+    "author": "",
+    "license": "MIT"
+}
